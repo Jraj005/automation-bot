@@ -1,0 +1,11 @@
+{
+  "name": "website-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node visit.js"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0"
+  }
+}
